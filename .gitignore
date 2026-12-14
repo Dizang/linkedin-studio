@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.DS_Store
+Thumbs.db
+# Never commit local working drafts, candidate CVs, or filled confidential profiles
+scratch/
+*.draft.txt
+*.clean.txt
+local-profiles/

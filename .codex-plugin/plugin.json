@@ -1,0 +1,36 @@
+{
+  "name": "linkedin-studio",
+  "version": "1.0.0",
+  "description": "Local-first LinkedIn recruiting, sourcing, agency BD, profile positioning, and humanized content studio with offline humanizer & QA tools.",
+  "author": {
+    "name": "Izlah (Dizang)",
+    "url": "https://github.com/Dizang"
+  },
+  "homepage": "https://github.com/Dizang/linkedin-studio",
+  "repository": "https://github.com/Dizang/linkedin-studio",
+  "license": "MIT",
+  "keywords": [
+    "linkedin",
+    "recruiting",
+    "sourcing",
+    "outreach",
+    "content",
+    "humanizer",
+    "agency-bd"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "LinkedIn Studio",
+    "shortDescription": "Recruiting, sourcing, BD & content desk",
+    "longDescription": "One local-first LinkedIn studio for recruiters, founders, and talent teams: role intake, Boolean/X-ray sourcing, evidence screening, interviews, outreach, inbox triage, offers/closures, agency BD, personal profile positioning, and humanized LinkedIn content.",
+    "developerName": "Izlah (Dizang)",
+    "capabilities": ["Read"],
+    "websiteURL": "https://github.com/Dizang/linkedin-studio",
+    "defaultPrompt": [
+      "Turn these hiring-manager notes into a role brief and scorecard.",
+      "Build LinkedIn Boolean and Google X-ray search strings for this role.",
+      "Draft and humanize a LinkedIn post from this real story."
+    ],
+    "category": "Productivity"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "linkedin-studio",
+  "displayName": "LinkedIn Studio",
+  "version": "1.0.0",
+  "description": "Local-first LinkedIn recruiting, sourcing, agency BD, profile positioning, and humanized content studio. Zero scraping, zero auto-sending, offline humanizer & QA tools included.",
+  "author": {
+    "name": "Izlah (Dizang)",
+    "url": "https://github.com/Dizang"
+  },
+  "homepage": "https://github.com/Dizang/linkedin-studio",
+  "repository": "https://github.com/Dizang/linkedin-studio",
+  "license": "MIT",
+  "keywords": [
+    "linkedin",
+    "recruiting",
+    "sourcing",
+    "outreach",
+    "content",
+    "humanizer",
+    "agency-bd"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

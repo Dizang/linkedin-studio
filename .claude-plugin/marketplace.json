@@ -1,0 +1,17 @@
+{
+  "name": "linkedin-studio-marketplace",
+  "owner": {
+    "name": "Izlah (Dizang)",
+    "url": "https://github.com/Dizang"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-studio",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "Local-first LinkedIn recruiting, sourcing, agency BD, profile positioning, and humanized content studio with offline humanizer, 5-check AI detector, Boolean/X-ray validator, and strict human-decision gates.",
+      "category": "productivity",
+      "homepage": "https://github.com/Dizang/linkedin-studio"
+    }
+  ]
+}

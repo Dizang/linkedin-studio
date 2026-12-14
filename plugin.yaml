@@ -1,0 +1,28 @@
+name: linkedin-studio
+label: LinkedIn Studio
+version: "1.0.0"
+manifest_version: 2
+api_version: 1
+kind: standalone
+description: "Complete local-first LinkedIn recruiting, sourcing, agency BD, personal brand, and content studio: 10 copy-paste workflows, a merged 209-term offline humanizer & 5-signal AI detector, 21 hook formulas, Boolean/X-ray & copy QA validators, and strict human-in-the-loop safety gates."
+author: "Izlah (Dizang)"
+license: MIT
+platforms: [windows, macos, linux]
+tags: [linkedin, recruiting, sourcing, outreach, content, humanizer, agency-bd, copywriting]
+config_schema:
+  profiles_dir:
+    type: str
+    default: ""
+    description: "Optional absolute path to a local folder containing your filled voice.md and company.md (keeps confidential desk terms outside the plugin folder). Blank falls back to bundled templates."
+  daily_invite_cap:
+    type: int
+    default: 20
+    description: "Advisory daily manual LinkedIn invite cap surfaced by copy QA reminders (verify current platform limits before use)."
+provides_tools:
+  - linkedin_studio_humanize
+  - linkedin_studio_detect
+  - linkedin_studio_hooks
+  - linkedin_studio_check_copy
+  - linkedin_studio_check_boolean
+  - linkedin_studio_profile_status
+provides_hooks: []
