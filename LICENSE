@@ -2,15 +2,6 @@ MIT License
 
 Copyright (c) 2026 Izlah (Dizang)
 
-Includes material adapted under the MIT License from:
-- Copyright (c) 2026 Cooped Up Life LLC (Work Insiders) — workinsiders/claude-skills
-- Copyright (c) 2026 Alexey Geht — gehtalexey/sourcing-sabra
-- Copyright (c) 2026 Jake Schincariol — Jakeschincariol/linkedin-agent-skill
-- Copyright (c) 2026 pedrambuilds — pedrambuilds/linkedin-agent-skill
-- Copyright (c) 2026 LinkedIn Skills contributors — voyager67/LinkedIn-Skills-360
-
-See SOURCES.md for full upstream licence texts, commit SHAs, and provenance.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
