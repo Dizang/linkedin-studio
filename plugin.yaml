@@ -17,7 +17,7 @@ config_schema:
   daily_invite_cap:
     type: int
     default: 20
-    description: "Advisory daily manual LinkedIn invite cap surfaced by copy QA reminders (verify current platform limits before use)."
+    description: "Advisory daily manual LinkedIn invite cap surfaced by copy QA reminders. It is not the binding limit: a free account can attach a personalised note to only ~3 requests per month, Premium to every request. See skills/linkedin-studio/references/current-guidance.md."
 provides_tools:
   - linkedin_studio_humanize
   - linkedin_studio_detect

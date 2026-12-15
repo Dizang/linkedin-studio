@@ -40,7 +40,7 @@ Load only the reference file(s) required for the active verb, plus `references/g
 ## Standard workflow
 
 1. **Identify the verb** from the table above. Finish one stage cleanly before moving to the next.
-2. **Check profiles:** Call `linkedin_studio_profile_status` (or inspect `profiles/voice.md` and `profiles/company.md`). Never invent facts for blank or `[FILL: ...]` fields — carry them forward as `[confirm: ...]`.
+2. **Check profiles:** Call `linkedin_studio_profile_status` (or inspect `profiles/voice.md` and `profiles/company.md`). Never invent facts for blank or `[FILL: ...]` fields — carry them forward as `[confirm: ...]`. Quote platform allowances and hiring-AI deadlines from `references/current-guidance.md`, never from memory.
 3. **Load the mode reference** from `references/` and follow its exact structure, limits, and checklists.
 4. **Run offline QA gates:**
    - **Prose (`post`, `outreach`, `triage`, `profile`, `bd`, external messages):** Run `linkedin_studio_humanize` -> rewrite flagged structural tells and watch terms by hand -> run `linkedin_studio_detect` (with before/after) and `linkedin_studio_check_copy`. On harnesses without native tools, run `scripts/humanize.py`, `scripts/detect.py`, and `scripts/check_copy.py` (see `references/humanize.md`).
@@ -57,5 +57,6 @@ Load only the reference file(s) required for the active verb, plus `references/g
 - `references/profile.md` — `profile` (self-only non-appearance audit, 2026 SEO headline, About, Experience, Featured)
 - `references/agency-bd.md` — `bd` (positioning, exclusive pitch, fee proposals, objections, case studies, PSL, account/90-day plans, offline email QA)
 - `references/humanize.md` — native tools + CLI fallback workflow, 209-term lexicon, 5-check panel, honest claims
+- `references/current-guidance.md` — dated, sourced LinkedIn sending allowances and hiring-AI deadlines (EU AI Act, Colorado ADMT, NYC LL144, California) and the line each corrects
 - `scripts/` — standalone zero-dependency CLI scripts (`humanize.py`, `detect.py`, `check_copy.py`, `check_boolean.py`) + `slop.json` + `hooks.json`
 - `profiles/` — blank `[FILL: ...]` templates (`voice.md`, `company.md`)

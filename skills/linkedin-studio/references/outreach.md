@@ -30,7 +30,7 @@ Require in one batched question if missing: (1) Who (name, current role, company
    - Shape: `{one specific work reference to them} + {one line of who you are} + {ZERO asks}`.
    - Must contain **zero asks** — no call ask, no pitch, no question mark, no link, no pay band.
    - Verify with `linkedin_studio_check_copy(channel="invite")` and print `[N/200]` next to the block.
-   - Manual safety reminder: keep daily manual invites low (e.g., max 20/day, `[verify current platform limit before use]`).
+   - Allowance reminder: a free account can attach a personalised note to only **3 requests per month** (an older help page says 5); Premium can attach one to every request. The note allowance, not a daily number, is the binding limit - plan for three `[verify current allowance before use]`. See `references/current-guidance.md`.
 2. **First message (wait 1 day after accept):**
    - **2-4 sentences.** Reference the specific thread from the invite (or a second verified work detail) for continuity.
    - Give something concrete first — for recruiting outreach: plain role facts (title, location/setup, pay range or `[confirm: pay range]`, truthful confidential description if client cannot be named, one-line sell).
@@ -44,7 +44,7 @@ Require in one batched question if missing: (1) Who (name, current role, company
 
 | Channel | Length limit | Required elements |
 |---|---|---|
-| **LinkedIn InMail** | 400-600 characters (subject <6 words) | Why you + plain role facts + pay range or `[confirm: pay range]` + 1 small ask + sign-off; 1 follow-up (+4d) max, then stop |
+| **LinkedIn InMail** | 400-600 characters (subject <6 words); hard caps are 1,900 in Recruiter/Sales Navigator and 2,000 on Premium | Why you + plain role facts + pay range or `[confirm: pay range]` + 1 small ask + sign-off; 1 follow-up (+4d) max, then stop |
 | **Candidate email** | Under 120 words (plain subject 2-6 words) | Real open authorised role; work-related hook; role/location/pay range upfront; 1 small ask; no attachments/links in email 1; sender name + org; `I found you through [confirm: contact source]`; plain opt-out line (`Reply "stop" and I won't write again.`); `[confirm: business mailing address]` where commercial email rules apply (`[verify before use]`). Never ask for CV, DOB, photo, ID, references, or current salary in email 1. 1 follow-up (+3-4 working days) max, then stop |
 | **Text / SMS** | Under 300 characters | Only to numbers the candidate shared for contact; name + org in line 1; easy opt-out; 1 follow-up max |
 | **Client BD / MPC email** | Under 100 words (<90 for MPC; subject 2-6 words) | Dated public hiring signal (or MPC with **written candidate permission + candidate-approved blind profile + avoid list** — never reveal candidate identity or current employer); no unapproved fee quotes; plain opt-out + `[confirm: business mailing address]` (`[verify before use]`); 1 follow-up max, then stop |
